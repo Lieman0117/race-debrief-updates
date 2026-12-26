@@ -1,7 +1,7 @@
 {
-  "notes": "Race Debrief look on every page; Home from any debrief",
-  "sha256": "e1f8f69fde438126077bf9c1b739ff7a8757fa8d15705068123ea9062aac51b9",
-  "sig": "Y+SEWG23sxdQO8PKykGMFAvDAX9R0WBKhQUP9Pxf6EUVXHIePsPqcx62RI14kGggfTd69QQZRf7uj5vqnPcRAw==",
-  "url": "https://raw.githubusercontent.com/Lieman0117/race-debrief-updates/main/RaceDebrief-1.2.0.exe",
-  "version": "1.2.0"
+  "notes": "Original logo back",
+  "sha256": "dc55c143156ea9f2a7658f2ac08223cfb1a7fee0e260480464d4a64d436838a1",
+  "sig": "fVKOBWqcnVHQIYi0gBv1fbJ7Ix+5bADs0GjZtjuOa+ycAJFdzTK0uECtb+ATLcH64yIafzBOdKC477i4xg6nBg==",
+  "url": "https://raw.githubusercontent.com/Lieman0117/race-debrief-updates/main/RaceDebrief-1.2.1.exe",
+  "version": "1.2.1"
 }
